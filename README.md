@@ -1,1 +1,1 @@
-# health
+No matter how much we want to solve all the health issues, never get sick, and always feel great, life makes its own adjustments, and health can get worse. Some people, to be honest, are just unlucky right away, and that’s people with type 1 diabetes. Even [managing type 1 diabetes while sick](https://www.breakthrought1d.org/t1d-resources/sick-days/) can’t really be called a full treatment, because it’s not curable. And for the patient or their parents, if it’s a child, there are only options on how to ease the condition and keep the disease in remission.
